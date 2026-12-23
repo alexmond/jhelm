@@ -5,7 +5,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.0.10</version>
+        <version>4.0.11</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>org.alexmond</groupId>
@@ -62,7 +62,7 @@
         <snakeyaml-engine.version>3.0.1</snakeyaml-engine.version>
         <bouncycastle.version>1.87</bouncycastle.version>
         <!-- Only the config-server sample uses Spring Cloud; 2025.1.x (Oakwood) targets Boot 4.0. -->
-        <spring-cloud.version>2025.1.2</spring-cloud.version>
+        <spring-cloud.version>2025.1.6</spring-cloud.version>
         <commons-compress.version>1.28.0</commons-compress.version>
         <chicory.version>1.7.5</chicory.version>
         <swagger-annotations.version>2.2.55</swagger-annotations.version>
