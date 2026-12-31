@@ -1,6 +1,6 @@
 = Changelog
 
-== 1.7.0 (unreleased)
+== 1.7.0
 
 === Spring Boot 4.2
 
@@ -12,6 +12,13 @@
 * Tomcat 11.0.30 (managed by Spring Boot 4.2.1), with the fixes for critical Tomcat security advisories first fixed in 11.0.29.
 * `ValueEncryptor` keeps `Encryptors.text`, which Spring Security 7.2 deprecates. Its replacement
   uses a different cipher, so values already encrypted with `{cipher}` would stop decrypting.
+* `1.7.0` also includes every change listed under `1.6.1` below.
+
+=== Dependencies
+
+* Bouncy Castle 1.87 (from 1.84). This is a security update: 1.85 fixes the critical and high
+  `bcprov-jdk18on` advisories.
+* networknt `json-schema-validator` 3.0.9 (from 3.0.5).
 
 == 1.6.1
 

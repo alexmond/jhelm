@@ -2,7 +2,7 @@
 
 `jhelm-mcp` exposes jhelm's Helm operations as https://modelcontextprotocol.io[Model Context
 Protocol] (MCP) tools, so an AI agent can render charts, search ArtifactHub, and manage
-releases by calling tools rather than shelling out to a binary. It is built on Spring AI 2.0
+releases by calling tools rather than shelling out to a binary. It is built on Spring AI 2.1
 and serves the STREAMABLE HTTP MCP transport (Spring MVC / webmvc).
 
 The same operations available over the xref:rest-api.adoc[REST API] are surfaced here as MCP
