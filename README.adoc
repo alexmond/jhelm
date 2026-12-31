@@ -1,5 +1,5 @@
 = jhelm
-:jhelm-version: 1.6.1
+:jhelm-version: 1.6.2
 :url-docs: https://www.alexmond.org/jhelm/current/
 :url-docs-mcp: https://www.alexmond.org/jhelm/current/mcp/
 :url-docs-rest: https://www.alexmond.org/jhelm/current/rest-api/
@@ -113,7 +113,8 @@ line, so pick the jhelm line that matches the Spring Boot version of your applic
 |===
 | jhelm | Spring Boot | Branch | Status
 
-| 1.6.x | 4.1.x | `main` | Current -- new features land here
+| 1.7.x | 4.2.x | `main` | Current -- new features land here
+| 1.6.x | 4.1.x | `4.1` | Maintenance -- bug fixes and Spring Boot patch updates only
 | 1.5.x | 4.0.x | `4.0` | Maintenance -- bug fixes and Spring Boot patch updates only
 |===
 
